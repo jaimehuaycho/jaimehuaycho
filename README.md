@@ -20,7 +20,7 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/jaimehuaycho/jaimehuaycho/main/assets/jaime-card.svg" alt="jaime.ts" width="640" />
+<img src="assets/jaime-card.svg" alt="jaime.ts" width="640" />
 
 </div>
 

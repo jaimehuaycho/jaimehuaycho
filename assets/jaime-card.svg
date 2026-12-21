@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" role="img" aria-label="jaime.ts profile card">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="720" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#15355c"/>
+      <stop offset="1" stop-color="#0f2540"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'JetBrains Mono','SF Mono',Menlo,Consolas,'Courier New',monospace; font-size: 17px; white-space: pre; }
+      .k { fill: #2dd4bf; }
+      .s { fill: #fcd34d; }
+      .t { fill: #e6eef6; }
+      .c { fill: #5f7a96; }
+      .l { opacity: 0; animation: show .5s ease forwards; }
+      .l1 { animation-delay: .3s; } .l2 { animation-delay: .8s; } .l3 { animation-delay: 1.3s; }
+      .l4 { animation-delay: 1.8s; } .l5 { animation-delay: 2.3s; } .l6 { animation-delay: 2.8s; }
+      .l7 { animation-delay: 3.3s; }
+      .caret { fill: #2dd4bf; animation: blink 1s steps(1) infinite; }
+      @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .l { animation: none; opacity: 1; } .caret { animation: none; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="718" height="288" rx="16" fill="url(#bg)" stroke="#2dd4bf" stroke-opacity=".25"/>
+  <rect x="1" y="1" width="718" height="44" rx="16" fill="#0b1c33" fill-opacity=".7"/>
+  <rect x="1" y="30" width="718" height="15" fill="#0b1c33" fill-opacity=".7"/>
+  <circle cx="28" cy="23" r="6" fill="#f87171"/>
+  <circle cx="50" cy="23" r="6" fill="#fbbf24"/>
+  <circle cx="72" cy="23" r="6" fill="#34d399"/>
+  <text x="96" y="28" class="c" style="font-size:13px">jaime.ts</text>
+  <rect x="1" y="45" width="718" height="2" fill="url(#bar)" opacity=".6"/>
+
+  <text x="32" y="86" class="l l1"><tspan class="k">const</tspan><tspan class="t"> jaime = {</tspan></text>
+  <text x="32" y="113" class="l l2"><tspan class="t">  role: </tspan><tspan class="s">'Backend Developer'</tspan><tspan class="t">,</tspan></text>
+  <text x="32" y="140" class="l l3"><tspan class="t">  studying: </tspan><tspan class="s">'Systems Engineering @ UCB'</tspan><tspan class="t">,</tspan></text>
+  <text x="32" y="167" class="l l4"><tspan class="t">  stack: [</tspan><tspan class="s">'NestJS'</tspan><tspan class="t">, </tspan><tspan class="s">'TypeScript'</tspan><tspan class="t">, </tspan><tspan class="s">'PostgreSQL'</tspan><tspan class="t">],</tspan></text>
+  <text x="32" y="194" class="l l5"><tspan class="t">  shipped: [</tspan><tspan class="s">'create-nestkit'</tspan><tspan class="t">, </tspan><tspan class="s">'Xaquikser'</tspan><tspan class="t">],</tspan></text>
+  <text x="32" y="221" class="l l6"><tspan class="t">  location: </tspan><tspan class="s">'La Paz, Bolivia'</tspan><tspan class="t">,</tspan></text>
+  <text x="32" y="248" class="l l7"><tspan class="t">  openToWork: </tspan><tspan class="k">true</tspan><tspan class="t">,</tspan></text>
+  <text x="32" y="272" class="l l7"><tspan class="t">}</tspan></text>
+  <rect class="caret" x="52" y="258" width="10" height="18"/>
+</svg>
